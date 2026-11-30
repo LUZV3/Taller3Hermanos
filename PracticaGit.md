@@ -1,2 +1,2 @@
 # Practica Git
-Estado inicial
+Revision de instalacion
