@@ -1,0 +1,8 @@
+target/
+verificacion/clases*/
+respaldo-*/
+*.log
+*.local.properties
+*.secret
+config/conexion.properties
+database/06-datos-semana-*.sql
