@@ -1,2 +1,2 @@
 # Practica Git
-Revision del entorno
+Revision de instalacion y del entorno
